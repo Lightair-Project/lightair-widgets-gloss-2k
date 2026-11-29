@@ -1,0 +1,57 @@
+{
+ "id": "io.github.lightair-project.gloss-2k",
+ "name": "Gloss 2K",
+ "version": "1.0.0",
+ "lightair": ">=1.1 <2",
+ "licence": "MIT AND OFL-1.1",
+ "author": "Lightair",
+ "description": "A turn-of-the-millennium set for pop and nostalgic streams: glossy chrome-rimmed alerts that wobble in, chat plates, recent events, a first-messages guestbook, an emote sparkle wall, now playing, a goal, a countdown, a ticker and socials.",
+ "platforms": [
+  "macos",
+  "windows",
+  "ios",
+  "android"
+ ],
+ "contents": [
+  {
+   "kind": "widget",
+   "path": "widgets/alerts"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/chat"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/recent"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/guestbook"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/emote-wall"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/now-playing"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/goal"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/countdown"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/ticker"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/socials"
+  }
+ ]
+}

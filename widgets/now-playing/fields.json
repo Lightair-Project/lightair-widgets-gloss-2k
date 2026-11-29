@@ -1,0 +1,65 @@
+{
+ "idleTitle": {
+  "type": "text",
+  "label": "When nothing plays",
+  "value": "Nothing playing",
+  "group": "Now playing"
+ },
+ "showArtwork": {
+  "type": "checkbox",
+  "label": "Album art on the disc",
+  "value": true,
+  "group": "Now playing"
+ },
+ "palette": {
+  "type": "dropdown",
+  "label": "Palette",
+  "value": "aqua",
+  "options": {
+   "aqua": "Aqua and pink",
+   "pink": "Pink and aqua",
+   "lime": "Lime and pink"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Accent (overrides the palette)",
+  "value": "#2FD8F0",
+  "group": "Look"
+ },
+ "finish": {
+  "type": "dropdown",
+  "label": "Finish",
+  "value": "chrome",
+  "options": {
+   "chrome": "Chrome (gloss and rim)",
+   "matte": "Matte (flat plates)"
+  },
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 96,
+  "min": 50,
+  "max": 100,
+  "step": 1,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 100,
+  "max": 140,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}
